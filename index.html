@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-MZ">
 <head>
   <meta charset="UTF-8" />
@@ -513,30 +513,34 @@
     </div>
   </header>
 
-  <section class="video-section">
+    <section class="video-section">
     <div class="container">
-      <h2 class="section-title">Veja Como Este Manual Protege o Seu Investimento</h2>
-      <p class="section-desc">Assista ao resumo rápido de 20 segundos sobre o que vai aplicar no seu pavilhão já no próximo lote.</p>
+      <h2 class="section-title">Veja na Prática Como Proteger o Seu Aviário</h2>
+      <p class="section-desc">Assista a estes dois vídeos curtos com protocolos reais de biossegurança, diagnóstico visual e vacinação que vai aplicar já no próximo lote.</p>
 
-      <div class="video-wrapper">
-        <div class="mini-video-player" id="playerBox">
-          <!-- Se você gravar um vídeo curto no telemóvel e salvar como video.mp4 na mesma pasta, ele toca automaticamente aqui -->
-          <video id="customVideo" controls playsinline poster="">
-            <source src="video.mp4" type="video/mp4" />
-          </video>
-
-          <div class="slide-content" id="slideContent">
-            <div class="slide-tag" id="slideTag">1 / 4 • ALERTA NO AVIÁRIO</div>
-            <div class="slide-title" id="slideTitle">Perder 15 frangos num lote já leva todo o seu lucro embora</div>
-            <div class="slide-text" id="slideText">Coccidiose, Newcastle, Gumboro e Ronqueira atacam rápido — mas podem ser evitadas com o protocolo certo.</div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; max-width: 920px; margin: 0 auto;">
+        <div class="video-wrapper" style="margin: 0; max-width: 100%;">
+          <div style="background: #0b2916; aspect-ratio: 16 / 9;">
+            <video controls playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+              <source src="video_biosseguranca.mp4#t=0.5" type="video/mp4" />
+            </video>
+          </div>
+          <div style="background: #111827; padding: 14px 16px; color: #ffffff;">
+            <div style="color: #fde047; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">Vídeo 1 • Prevenção</div>
+            <div style="font-size: 0.98rem; font-weight: 700; margin-top: 2px;">Biossegurança e Controlo no Pavilhão</div>
           </div>
         </div>
-        <div class="video-controls">
-          <button class="play-toggle" id="playBtn" onclick="togglePlay()">❚❚ Pausar</button>
-          <div class="progress-bar">
-            <div class="progress-fill" id="progressFill"></div>
+
+        <div class="video-wrapper" style="margin: 0; max-width: 100%;">
+          <div style="background: #0b2916; aspect-ratio: 16 / 9;">
+            <video controls playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+              <source src="video_diagnostico.mp4#t=0.5" type="video/mp4" />
+            </video>
           </div>
-          <span id="slideCounter">0:05 / 0:20</span>
+          <div style="background: #111827; padding: 14px 16px; color: #ffffff;">
+            <div style="color: #fde047; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">Vídeo 2 • Diagnóstico & Vacinação</div>
+            <div style="font-size: 0.98rem; font-weight: 700; margin-top: 2px;">Identificar Doenças e Dosear Vacinas</div>
+          </div>
         </div>
       </div>
 
@@ -731,3 +735,4 @@
 
 </body>
 </html>
+
