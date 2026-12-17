@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual Prático de Sanidade Avícola — Aviário Bom Frango | Grupo Loforte</title>
+  <meta name="description" content="Proteja o seu lote de frangos de corte em Moçambique. Mais de 300 cópias vendidas! Guia técnico completo de biossegurança, diagnóstico visual, tratamentos e vacinação. Apenas 199 MT." />
+  <style>
+    :root {
+      --verde-escuro: #134e2a;
+      --verde-medio: #1e7e44;
+      --verde-claro: #e8f5ed;
+      --ouro: #d49b1a;
+      --ouro-hover: #b88310;
+      --texto: #1f2937;
+      --texto-suave: #4b5563;
+      --fundo: #f9fafb;
+      --branco: #ffffff;
+      --borda: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background-color: var(--fundo);
+      color: var(--texto);
+      line-height: 1.6;
+    }
+
+    .topbar {
+      background-color: var(--verde-escuro);
+      color: var(--branco);
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    .topbar span {
+      color: #fde047;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header.hero {
+      background: linear-gradient(135deg, #0f3d21 0%, #1a6337 100%);
+      color: var(--branco);
+      padding: 44px 0 54px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(212, 155, 26, 0.2);
+      border: 1px solid var(--ouro);
+      color: #fde047;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .social-proof-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 224, 71, 0.5);
+      color: #ffffff;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .social-proof-pill span {
+      color: #fde047;
+    }
+
+    h1 {
+      font-size: 2.05rem;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      font-weight: 800;
+    }
+
+    .hero p.sub {
+      font-size: 1.03rem;
+      color: #e5e7eb;
+      margin-bottom: 22px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      background-color: var(--ouro);
+      color: #111827;
+      font-weight: 800;
+      font-size: 1.05rem;
+      padding: 16px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background-color: var(--ouro-hover);
+      transform: translateY(-2px);
+    }
+
+    .cta-sub {
+      display: block;
+      font-size: 0.8rem;
+      color: #d1d5db;
+      margin-top: 10px;
+    }
+
+    .ebook-mockup {
+      background: var(--branco);
+      border-radius: 12px;
+      padding: 24px;
+      color: var(--texto);
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+      border-top: 6px solid var(--ouro);
+      text-align: center;
+    }
+
+    .ebook-cover-box {
+      background: linear-gradient(160deg, var(--verde-escuro), #1e7e44);
+      color: var(--branco);
+      border-radius: 8px;
+      padding: 26px 18px;
+      margin-bottom: 14px;
+      border: 2px solid var(--ouro);
+    }
+
+    .ebook-cover-box small {
+      color: #fde047;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+    }
+
+    .ebook-cover-box h3 {
+      font-size: 1.25rem;
+      margin: 10px 0;
+      line-height: 1.3;
+    }
+
+    .ebook-cover-box p {
+      font-size: 0.82rem;
+      color: #e5e7eb;
+    }
+
+    .copies-badge {
+      background: var(--verde-claro);
+      color: var(--verde-escuro);
+      font-weight: 800;
+      font-size: 0.82rem;
+      padding: 6px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      display: inline-block;
+    }
+
+    .price-tag {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--verde-escuro);
+    }
+
+    .price-old {
+      text-decoration: line-through;
+      color: #9ca3af;
+      font-size: 0.95rem;
+    }
+
+    section {
+      padding: 46px 0;
+    }
+
+    h2.section-title {
+      text-align: center;
+      font-size: 1.7rem;
+      color: var(--verde-escuro);
+      margin-bottom: 12px;
+      font-weight: 800;
+    }
+
+    p.section-desc {
+      text-align: center;
+      color: var(--texto-suave);
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+
+    /* Mini Vídeo / Apresentação Interativa */
+    .video-section {
+      background: var(--branco);
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .video-wrapper {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #0b2916;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.18);
+      border: 3px solid var(--ouro);
+    }
+
+    .mini-video-player {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: linear-gradient(135deg, #0f3d21, #165931);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 24px;
+      color: #ffffff;
+    }
+
+    .mini-video-player video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: none;
+    }
+
+    .slide-content {
+      z-index: 2;
+      max-width: 560px;
+      transition: opacity 0.4s ease;
+    }
+
+    .slide-tag {
+      background: var(--ouro);
+      color: #111827;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      display: inline-block;
+      margin-bottom: 12px;
+    }
+
+    .slide-title {
+      font-size: 1.55rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .slide-text {
+      font-size: 0.98rem;
+      color: #e5e7eb;
+    }
+
+    .video-controls {
+      background: #111827;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      color: #ffffff;
+      font-size: 0.85rem;
+    }
+
+    .progress-bar {
+      flex: 1;
+      height: 6px;
+      background: #374151;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 25%;
+      background: var(--ouro);
+      transition: width 0.3s linear;
+    }
+
+    .play-toggle {
+      background: var(--verde-medio);
+      color: #ffffff;
+      border: none;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+
+    /* Prova Social Números */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-top: 28px;
+      text-align: center;
+    }
+
+    .stat-box {
+      background: var(--verde-claro);
+      border: 1px solid #bbf7d0;
+      padding: 16px;
+      border-radius: 10px;
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.5rem;
+      color: var(--verde-escuro);
+      font-weight: 900;
+    }
+
+    .stat-box span {
+      font-size: 0.85rem;
+      color: #374151;
+      font-weight: 600;
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--branco);
+      border: 1px solid var(--borda);
+      border-radius: 10px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--verde-escuro);
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      color: var(--texto-suave);
+    }
+
+    .chapters-bg {
+      background-color: var(--branco);
+      border-top: 1px solid var(--borda);
+      border-bottom: 1px solid var(--borda);
+    }
+
+    .chapter-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+
+    .chapter-item {
+      background: var(--verde-claro);
+      border-left: 4px solid var(--verde-medio);
+      padding: 18px;
+      border-radius: 6px;
+    }
+
+    .chapter-item strong {
+      display: block;
+      color: var(--verde-escuro);
+      margin-bottom: 4px;
+      font-size: 1rem;
+    }
+
+    .chapter-item span {
+      font-size: 0.88rem;
+      color: #374151;
+    }
+
+    .offer-box {
+      background: var(--branco);
+      border: 2px solid var(--verde-medio);
+      border-radius: 14px;
+      padding: 36px 24px;
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto;
+      box-shadow: 0 15px 30px rgba(19, 78, 42, 0.1);
+    }
+
+    .steps {
+      text-align: left;
+      background: #f3f4f6;
+      padding: 18px;
+      border-radius: 8px;
+      margin: 20px 0 26px;
+      font-size: 0.92rem;
+    }
+
+    .steps ol {
+      margin-left: 20px;
+    }
+
+    .steps li {
+      margin-bottom: 6px;
+    }
+
+    .faq-item {
+      background: var(--branco);
+      border: 1px solid var(--borda);
+      border-radius: 8px;
+      padding: 18px;
+      margin-bottom: 12px;
+    }
+
+    .faq-item h4 {
+      color: var(--verde-escuro);
+      margin-bottom: 6px;
+    }
+
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 28px 16px;
+      font-size: 0.85rem;
+    }
+
+    footer strong {
+      color: var(--branco);
+    }
+
+    @media (max-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+      .stats-bar {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 1.7rem;
+      }
+      .slide-title {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    AVIÁRIO BOM FRANGO • UMA INICIATIVA <span>GRUPO LOFORTE</span>
+  </div>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">Manual Técnico • Realidade de Moçambique</div>
+        <br />
+        <div class="social-proof-pill">
+          ★★★★★ <span>+300 cópias vendidas</span> para avicultores em todo Moçambique
+        </div>
+        <h1>Pare de Perder Frangos e Dinheiro no Seu Aviário por Doenças Evitáveis</h1>
+        <p class="sub">
+          O guia prático e ilustrado de biossegurança, diagnóstico visual rápido e protocolos de tratamento adaptado ao clima, rações e medicamentos disponíveis em Moçambique.
+        </p>
+        <a class="cta-btn" href="https://wa.me/258835550359?text=Ol%C3%A1%20Grupo%20Loforte!%20Vi%20a%20p%C3%A1gina%20da%20Avi%C3%A1rio%20Bom%20Frango%20e%20quero%20adquirir%20o%20Manual%20de%20Sanidade%20Av%C3%ADcola%20(199%20MT)." target="_blank">
+          COMPRAR AGORA POR 199 MT
+        </a>
+        <span class="cta-sub">Entrega imediata em PDF no seu WhatsApp • Pagamento via M-Pesa ou e-Mola</span>
+      </div>
+
+      <div class="ebook-mockup">
+        <div class="ebook-cover-box">
+          <small>Aviário Bom Frango • Grupo Loforte</small>
+          <h3>Manual Prático de Sanidade Avícola</h3>
+          <p>Prevenção, Diagnóstico e Controlo de Doenças em Frangos de Corte (Moçambique)</p>
+        </div>
+        <div class="copies-badge">✔ Mais de 300 cópias vendidas</div>
+        <div class="price-old">De 450 MT por apenas:</div>
+        <div class="price-tag">199 MT</div>
+        <p style="font-size: 0.85rem; color: #4b5563; margin-top: 4px;">Acesso vitalício • Leitura fácil no telemóvel</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="video-section">
+    <div class="container">
+      <h2 class="section-title">Veja Como Este Manual Protege o Seu Investimento</h2>
+      <p class="section-desc">Assista ao resumo rápido de 20 segundos sobre o que vai aplicar no seu pavilhão já no próximo lote.</p>
+
+      <div class="video-wrapper">
+        <div class="mini-video-player" id="playerBox">
+          <!-- Se você gravar um vídeo curto no telemóvel e salvar como video.mp4 na mesma pasta, ele toca automaticamente aqui -->
+          <video id="customVideo" controls playsinline poster="">
+            <source src="video.mp4" type="video/mp4" />
+          </video>
+
+          <div class="slide-content" id="slideContent">
+            <div class="slide-tag" id="slideTag">1 / 4 • ALERTA NO AVIÁRIO</div>
+            <div class="slide-title" id="slideTitle">Perder 15 frangos num lote já leva todo o seu lucro embora</div>
+            <div class="slide-text" id="slideText">Coccidiose, Newcastle, Gumboro e Ronqueira atacam rápido — mas podem ser evitadas com o protocolo certo.</div>
+          </div>
+        </div>
+        <div class="video-controls">
+          <button class="play-toggle" id="playBtn" onclick="togglePlay()">❚❚ Pausar</button>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <span id="slideCounter">0:05 / 0:20</span>
+        </div>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat-box">
+          <strong>+300</strong>
+          <span>Cópias Vendidas em Moçambique</span>
+        </div>
+        <div class="stat-box">
+          <strong>9 Doenças</strong>
+          <span>Com Diagnóstico e Tratamento</span>
+        </div>
+        <div class="stat-box">
+          <strong>199 MT</strong>
+          <span>Pagamento Único via M-Pesa / e-Mola</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2 class="section-title">Um Único Surto Pode Levar Todo o Lucro do Lote</h2>
+      <p class="section-desc">
+        Muitos avicultores em Moçambique investem caro em pintos de 1 dia e ração, mas perdem metade do lote por falhas simples de maneio ou por descobrirem a doença tarde demais.
+      </p>
+      <div class="pain-grid">
+        <div class="card">
+          <h3>Mortalidade Repentina</h3>
+          <p>Aves que amanhecem mortas sem explicação aparente por falhas na vacinação de Newcastle ou Gumboro.</p>
+        </div>
+        <div class="card">
+          <h3>Fezes com Sangue e Atraso no Peso</h3>
+          <p>Coccidiose silenciosa causada por cama húmida que destrói o intestino e faz o frango comer sem engordar.</p>
+        </div>
+        <div class="card">
+          <h3>Ronqueira e Cabeça Inchada</h3>
+          <p>Problemas respiratórios (DCR e Coriza) provocados por excesso de amoníaco, poeira ou correntes de ar frio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapters-bg">
+    <div class="container">
+      <h2 class="section-title">O Que Vai Encontrar Dentro do E-book</h2>
+      <p class="section-desc">Conteúdo directo ao ponto, com ilustrações técnicas de necrópsia, vacinação e maneio de pavilhão.</p>
+      <div class="chapter-list">
+        <div class="chapter-item">
+          <strong>1. Biossegurança e Vazio Sanitário</strong>
+          <span>Passo a passo da limpeza, desinfecção, pedilúvio, controlo de cortinas e tratamento da água.</span>
+        </div>
+        <div class="chapter-item">
+          <strong>2. Diagnóstico Visual Rápido</strong>
+          <span>Como identificar doenças pelas fezes, respiração e comportamento antes que o surto se espalhe.</span>
+        </div>
+        <div class="chapter-item">
+          <strong>3. Guia Completo das Principais Doenças</strong>
+          <span>Coccidiose, Newcastle, Gumboro, DCR, Coriza, Salmonelose, Colibacilose, Bouba e Micotoxicoses.</span>
+        </div>
+        <div class="chapter-item">
+          <strong>4. Ilustrações Anatómicas e Necrópsia</strong>
+          <span>Comparação visual entre intestino e sistema respiratório sadios vs. lesionados.</span>
+        </div>
+        <div class="chapter-item">
+          <strong>5. Calendário de Vacinação (Dia 1 ao 21)</strong>
+          <span>Vias de aplicação (ocular, água declorada, spray) e regras da cadeia de frio.</span>
+        </div>
+        <div class="chapter-item">
+          <strong>6. Cálculo de Doses e Ficha Diária</strong>
+          <span>Como calcular exactamente a medicação por peso vivo e tabela pronta para colar no aviário.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comprar">
+    <div class="container">
+      <div class="offer-box">
+        <span class="badge" style="color: #134e2a; background: #e8f5ed;">+300 Cópias Vendidas • Oferta Especial</span>
+        <h2 style="font-size: 1.6rem; color: #134e2a; margin: 10px 0;">Garanta Já o Seu Manual Completo</h2>
+        <p style="color: #4b5563;">Menos do que o valor de <strong>1 único frango vivo</strong> para proteger todo o seu investimento.</p>
+        <div class="price-tag" style="margin: 14px 0;">199 MT</div>
+
+        <div class="steps">
+          <strong>Como receber o e-book em 2 minutos:</strong>
+          <ol>
+            <li>Clique no botão verde abaixo para abrir o atendimento oficial do <strong>Grupo Loforte</strong> no WhatsApp.</li>
+            <li>Receba os dados de pagamento rápido (<strong>M-Pesa</strong> ou <strong>e-Mola</strong>).</li>
+            <li>Envie o comprovativo e receba imediatamente o PDF completo no seu telemóvel.</li>
+          </ol>
+        </div>
+
+        <a class="cta-btn" style="width: 100%; background-color: #1e7e44; color: #ffffff;" href="https://wa.me/258835550359?text=Ol%C3%A1%20Grupo%20Loforte!%20Vi%20a%20p%C3%A1gina%20da%20Avi%C3%A1rio%20Bom%20Frango%20e%20quero%20adquirir%20o%20Manual%20de%20Sanidade%20Av%C3%ADcola%20(199%20MT)." target="_blank">
+          PEDIR AGORA PELO WHATSAPP (+258 83 555 0359)
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 10px;">
+    <div class="container" style="max-width: 720px;">
+      <h2 class="section-title">Perguntas Frequentes</h2>
+      <div class="faq-item">
+        <h4>Como vou receber o livro depois de pagar?</h4>
+        <p>Assim que enviar o comprovativo do M-Pesa ou e-Mola no nosso WhatsApp, enviamos o ficheiro PDF directamente na conversa para abrir ou imprimir.</p>
+      </div>
+      <div class="faq-item">
+        <h4>Serve para quem cria poucos frangos (ex: 50 ou 100 aves)?</h4>
+        <p>Sim! As regras de biossegurança, vacinação e cálculo de medicação servem tanto para pequenos aviários de quintal como para pavilhões comerciais.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>Aviário Bom Frango</strong> — Um projecto <strong>Grupo Loforte</strong> (Moçambique)</p>
+    <p style="margin-top: 6px;">Atendimento Oficial: +258 83 555 0359 • Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    const slides = [
+      {
+        tag: "1 / 4 • ALERTA NO AVIÁRIO",
+        title: "Perder 15 frangos num lote já leva todo o seu lucro embora",
+        text: "Coccidiose, Newcastle, Gumboro e Ronqueira atacam rápido — mas podem ser evitadas com o protocolo certo.",
+        time: "0:05 / 0:20",
+        progress: "25%"
+      },
+      {
+        tag: "2 / 4 • DIAGNÓSTICO RÁPIDO",
+        title: "Identifique a doença antes que o surto se espalhe",
+        text: "Aprenda a ler os sinais nas fezes, na respiração e no comportamento das aves logo nas primeiras horas.",
+        time: "0:10 / 0:20",
+        progress: "50%"
+      },
+      {
+        tag: "3 / 4 • VACINAÇÃO E DOSES EXACTAS",
+        title: "Nunca mais perca dinheiro com vacinas mal aplicadas",
+        text: "Calendário completo do Dia 1 ao Dia 21, uso de leite desnatado para neutralizar cloro e cálculo exacto de remédios.",
+        time: "0:15 / 0:20",
+        progress: "75%"
+      },
+      {
+        tag: "4 / 4 • +300 CÓPIAS VENDIDAS",
+        title: "Proteja o seu aviário hoje por apenas 199 MT",
+        text: "Clique no botão abaixo, pague via M-Pesa ou e-Mola e receba o PDF completo na hora pelo WhatsApp.",
+        time: "0:20 / 0:20",
+        progress: "100%"
+      }
+    ];
+
+    let currentSlide = 0;
+    let isPlaying = true;
+    let interval = setInterval(nextSlide, 4500);
+
+    function renderSlide() {
+      const s = slides[currentSlide];
+      document.getElementById("slideTag").textContent = s.tag;
+      document.getElementById("slideTitle").textContent = s.title;
+      document.getElementById("slideText").textContent = s.text;
+      document.getElementById("slideCounter").textContent = s.time;
+      document.getElementById("progressFill").style.width = s.progress;
+    }
+
+    function nextSlide() {
+      currentSlide = (currentSlide + 1) % slides.length;
+      renderSlide();
+    }
+
+    function togglePlay() {
+      const btn = document.getElementById("playBtn");
+      if (isPlaying) {
+        clearInterval(interval);
+        btn.textContent = "▶ Reproduzir";
+        isPlaying = false;
+      } else {
+        interval = setInterval(nextSlide, 4500);
+        btn.textContent = "❚❚ Pausar";
+        isPlaying = true;
+      }
+    }
+
+    // Se existir um ficheiro video.mp4 na pasta, activa o leitor de vídeo real automaticamente
+    const vid = document.getElementById("customVideo");
+    vid.addEventListener("loadeddata", () => {
+      clearInterval(interval);
+      document.getElementById("slideContent").style.display = "none";
+      document.querySelector(".video-controls").style.display = "none";
+      vid.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
